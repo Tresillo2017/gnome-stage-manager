@@ -1,0 +1,9 @@
+{
+  "uuid": "stage-manager@gnome-extensions",
+  "name": "Stage Manager",
+  "description": "macOS Stage Manager for GNOME Shell",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.stage-manager",
+  "url": ""
+}
